@@ -39,6 +39,14 @@ A production-ready Early Warning System (EWS) that identifies at-risk students a
 - **State Management**: TanStack Query
 - **Charts**: Recharts
 - **Icons**: Lucide React
+Front Page-
+<img width="1904" height="965" alt="image" src="https://github.com/user-attachments/assets/f836ab73-d971-4a41-9019-3fd908cf8376" />
+Login Page -
+<img width="1909" height="971" alt="image" src="https://github.com/user-attachments/assets/441445ff-8fb6-448d-b3a9-65909f3a2b8f" />
+Dashboard Page -
+<img width="1919" height="972" alt="image" src="https://github.com/user-attachments/assets/914dc115-61e1-4103-9efa-624dc7fc59b1" />
+
+
 
 ### Infrastructure
 - **Containerization**: Docker Compose
