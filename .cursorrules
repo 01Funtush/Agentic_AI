@@ -1,0 +1,37 @@
+# EWS Agentic - Early Warning System
+
+## Project Overview
+This is a production-ready Early Warning System (EWS) that identifies at-risk students and recommends tailored interventions using a LangGraph multi-agent pipeline.
+
+## Tech Stack
+- **Backend**: Python 3.11+, FastAPI, SQLAlchemy 2, Alembic, PostgreSQL, Redis, LangGraph
+- **Frontend**: React + Vite + TypeScript, TailwindCSS, shadcn/ui, TanStack Query
+- **ML**: LightGBM, SHAP, scikit-learn, Pandas
+- **Infrastructure**: Docker Compose, Prometheus metrics
+
+## Code Style
+- Use type hints everywhere
+- Follow PEP 8 and Black formatting
+- Keep functions small and focused
+- Use meaningful variable names
+- Add docstrings for all public functions
+- Write tests for critical functionality
+
+## Architecture
+- Multi-agent pipeline: ingest → validate → features → risk → signals → recommend → notify
+- JWT auth with role-based access (admin, educator, analyst, student)
+- Audit logging for all educator actions
+- Privacy-first design with minimal PII storage
+
+## Key Files
+- `backend/app/main.py` - FastAPI app factory
+- `backend/app/services/langgraph_pipeline.py` - Multi-agent pipeline
+- `backend/app/routers/` - API endpoints
+- `backend/ml/train.py` - ML training CLI
+- `frontend/src/pages/Dashboard.tsx` - Educator dashboard
+- `docker-compose.yml` - Full stack deployment
+
+## Development
+- Run `make setup && make migrate && make seed && make dev` for backend
+- Run `npm i && npm run dev` in frontend/ for frontend
+- Use `docker compose up --build` for full stack
